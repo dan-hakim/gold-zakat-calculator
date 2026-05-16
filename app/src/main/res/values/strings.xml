@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Gold Zakat Calculator</string>
+
+    <string name="calc_instructions">Enter the total gold weight in grams, choose whether the gold is kept or worn as jewelry and provide the current market value per gram to compute your zakat payment.</string>
+
+    <string name="gold_weight_hint">Gold Weight (grams)</string>
+    <string name="gold_value_hint">Current Gold Value per Gram (RM)</string>
+    <string name="btn_calculate">Calculate Zakat</string>
+
+    <string name="error_empty_weight">Please enter the gold weight.</string>
+    <string name="error_empty_value">Please enter current gold value.</string>
+</resources>
