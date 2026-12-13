@@ -72,7 +72,7 @@
         android:id="@+id/tvGitHubUrl"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="https://github.com/hakimdanialz-create/2024783709_Individual_Assignment_Zakat"
+        android:text="https://github.com/dan-hakim/gold-zakat-calculator"
         android:textColor="#D4AF37"
         android:textSize="16sp"
         android:textStyle="bold"
