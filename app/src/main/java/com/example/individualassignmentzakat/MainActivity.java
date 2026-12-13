@@ -125,7 +125,7 @@ public class MainActivity extends AppCompatActivity {
             // Share application source text URL
             Intent shareIntent = new Intent(Intent.ACTION_SEND);
             shareIntent.setType("text/plain");
-            String shareMessage = "Check out my Gold Zakat Calculator application on GitHub: https://github.com/hakimdanialz-create/2024783709_Individual_Assignment_Zakat";
+            String shareMessage = "Check out my Gold Zakat Calculator application on GitHub: https://github.com/dan-hakim/gold-zakat-calculator";
             shareIntent.putExtra(Intent.EXTRA_TEXT, shareMessage);
             startActivity(Intent.createChooser(shareIntent, "Share application link via:"));
             return true;
