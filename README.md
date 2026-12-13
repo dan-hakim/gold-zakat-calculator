@@ -62,5 +62,3 @@ app/src/main/
 
 **Muhammad Danial Hakim Bin Zulkifly**
 GitHub: [@hakimdanialz-create](https://github.com/hakimdanialz-create)
-
-Built as an individual assignment for ICT602.
