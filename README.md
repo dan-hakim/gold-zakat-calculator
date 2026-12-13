@@ -61,4 +61,4 @@ app/src/main/
 ## Author
 
 **Muhammad Danial Hakim Bin Zulkifly**
-GitHub: [@hakimdanialz-create](https://github.com/hakimdanialz-create)
+GitHub: [@dan-hakim](https://github.com/dan-hakim)
